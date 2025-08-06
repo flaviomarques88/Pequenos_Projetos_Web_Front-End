@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Feras Informática</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="Imagens/logo.png">
+    <!--CSS-->
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <form action="logar.php" method="post" class="transparente">
+            <img src="Imagens/logo.png" alt="Logo" width="150px">
+            <label for="email">E-Mail:</label>
+            <input type="text" id="email" name="email" maxlength="45" required placeholder="Digite seu email">
+            <label for="password">Senha:</label>
+            <input type="password" id="password" name="password" required placeholder="Senha">
+            <input type="submit" name="btn_enviar" value="Entrar">
+            <input type="button" name="btn_cadastrar" value="Cadastrar-se"
+            onclick="window.location.href='cadastrar-se.html'">
+        </form>
+    </div>
+    <footer>
+        <p>&copy; 2025 Feras Informática. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

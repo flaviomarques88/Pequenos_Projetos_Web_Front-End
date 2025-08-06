@@ -1,0 +1,66 @@
+body {
+	background: url("Imagens/fundo.png") no-repeat center center fixed;
+	background-size: cover;
+	font-family: 'Roboto', Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+	color: black;
+}
+
+.form-container {
+	max-width: 400px;
+	margin: 50px auto;
+	padding: 25px;
+	background: rgba(255, 255, 255, 0);
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 2);
+	border-radius: 10px;
+}
+
+.form-container h1 {
+	text-align: center;
+	color: gray;
+	font-size: 1.8rem;
+	margin-bottom: 20px;
+}
+
+.form-group {
+	margin-bottom: 10px;
+}
+
+.form-group label {
+	display: block;
+	margin-bottom: 5px;
+	font-weight: bold;
+	color: rgb(94, 93, 93);
+}
+
+.form-group input,
+.form-group select,
+.form-group button {
+	width: 100%;
+	padding: 12px;
+	margin: 8px 0;
+	border: 2px solid #c4c2c2;
+	border-radius: 8px;
+	box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+	border-color: gray;
+	box-shadow: 0 0 5px rgba(100, 100, 100, 1);
+	outline: none;
+}
+
+.form-group button {
+	background: linear-gradient(90deg, #70a2d8, #0056b3);
+	color: #fff;
+	border: none;
+	cursor: pointer;
+	font-weight: bold;
+	transition: background 2.3s ease;
+}
+
+.form-group button:hover {
+	background: linear-gradient(90deg, #0056b3, #0056b3);
+}
